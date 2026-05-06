@@ -22155,7 +22155,7 @@ $iDy:1}
 A.aaP.prototype={
 $1(a){var s=A.cx().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"https://www.gstatic.com/flutter-canvaskit/59aa584fdf100e6c78c785d8a5b565d1de4b48ab/":s)+a},
+return(s==null?"https://www.gstatic.com/flutter-canvaskit/42d3d75a56efe1a2e9902f52dc8006099c45d937/":s)+a},
 $S:144}
 A.Gg.prototype={
 gAC(){var s=this.b
@@ -66769,7 +66769,7 @@ return A.Q($async$u9,r)}}
 A.Ys.prototype={}
 A.D8.prototype={
 L(a){var s=null
-return new A.uG(B.AC,"Grid Trail Prototype",A.ae0(s,A.age(B.W,s,s,B.kA),B.zt,!0),!1,s)}}
+return new A.uG(B.AC,"Grid Trail",A.ae0(s,A.age(B.W,s,s,B.kA),B.zt,!0),!1,s)}}
 A.fc.prototype={
 G(){return"Difficulty."+this.b}}
 A.bn.prototype={
@@ -72819,7 +72819,7 @@ B.No=new A.fr("Hint snaps you back to the last correct move and points toward th
 B.Kj=new A.j(!0,null,null,null,null,null,20,B.de,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.Np=new A.fr("How to play",null,B.Kj,null,null,null,null,null)
 B.Nq=new A.fr("The puzzle only counts as solved if your final square is the highest number on the board.",null,null,null,null,null,null,null)
-B.Nr=new A.fr("Grid Trail Prototype",null,null,null,null,null,null,null)
+B.Nr=new A.fr("Grid Trail",null,null,null,null,null,null,null)
 B.Ns=new A.fr("Dragging backwards over your previous square removes moves so you can correct the path.",null,null,null,null,null,null,null)
 B.Nt=new A.fr("Start on the circle numbered 1, then drag across the grid one square at a time.",null,null,null,null,null,null,null)
 B.PQ=new A.a2I(0,"system")

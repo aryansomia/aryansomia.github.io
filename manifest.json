@@ -1,11 +1,11 @@
 {
-    "name": "grid_trail_app",
-    "short_name": "grid_trail_app",
+    "name": "Grid Trail",
+    "short_name": "Grid Trail",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Grid Trail is a path puzzle game where you visit numbered checkpoints in order and fill every square exactly once.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
